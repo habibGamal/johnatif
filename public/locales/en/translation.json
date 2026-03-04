@@ -1,0 +1,719 @@
+{
+    "nav": {
+        "home": "Home",
+        "about": "About",
+        "services": "Services",
+        "portfolio": "Blog",
+        "contact": "Contact",
+        "getStarted": "Start Your Dive"
+    },
+    "clientLogos": {
+        "trustedBy": "Our Clients"
+    },
+    "hero": {
+        "badge": "Your Growth Journey Starts Here",
+        "title": {
+            "mystical": "dddd",
+            "marketing": "Marketing",
+            "beyond": "Epic Results"
+        },
+        "subtitle": "At Aurora, we guide brands on a journey to thrive. Dive into success with strategies that",
+        "highlight": "inspire, captivate, and convert.",
+        "cta": {
+            "primary": "Start Your Dive",
+            "secondary": "Let's Talk"
+        },
+        "stats": {
+            "clients": "Happy Clients",
+            "roi": "Average ROI",
+            "reach": "Reach Generated"
+        }
+    },
+    "services": {
+        "badge": "Our Services",
+        "title": "What We Do",
+        "subtitle": "From bold strategies to flawless execution, Aurora delivers marketing solutions that drive growth and turn brands into success stories.",
+        "items": {
+            "branding": {
+                "title": "Branding & Identity",
+                "description": "Craft powerful brand identities that resonate deeply with your audience and stand the test of time."
+            },
+            "marketing": {
+                "title": "Digital Marketing",
+                "description": "Create strategic, high-impact campaigns across every digital channel to boost awareness and maximize ROI."
+            },
+            "growth": {
+                "title": "Growth Strategy",
+                "description": "Leverage data-driven insights to scale your business and accelerate revenue growth."
+            },
+            "social": {
+                "title": "Social Media",
+                "description": "Build loyal communities and spark engagement across all major social platforms."
+            }
+        },
+        "learnMore": "Learn More"
+    },
+    "whyChooseUs": {
+        "badge": "Why Choose Us",
+        "title": "Your Creative Partner in the Aurora for Success",
+        "subtitle": "We don't just run campaigns — we craft journeys. At Aurora, we blend strategy, creativity, and innovation to build lasting partnerships that fuel your brand's growth.",
+        "items": {
+            "creative": {
+                "title": "Creative Strategy",
+                "description": "Bold, innovative concepts that make your brand impossible to ignore"
+            },
+            "dataDriven": {
+                "title": "Data-Driven",
+                "description": "Every move guided by in-depth analytics and real-time insights"
+            },
+            "results": {
+                "title": "Results Oriented",
+                "description": "Laser-focused on delivering measurable growth and lasting impact"
+            }
+        }
+    },
+    "achievements": {
+        "badge": "Our Impact",
+        "title": "Success by the Numbers",
+        "subtitle": "Every number tells a story of transformation. Your brand could be the next success we celebrate.",
+        "stats": {
+            "clients": "Happy Clients",
+            "campaigns": "Campaigns Launched",
+            "roi": "Average ROI",
+            "reach": "Reach Generated",
+            "impressions": "Impressions",
+            "trafficGrowth": "Traffic Growth"
+        },
+        "descriptions": {
+            "roiDesc": "E-commerce client saw 3x return on ad spend",
+            "impressionsDesc": "Social media campaign reach in 30 days",
+            "trafficDesc": "Organic website traffic increase in 6 months"
+        }
+    },
+    "blog": {
+        "badge": "Our Blog",
+        "title": "Latest Insights & Tips",
+        "subtitle": "Explore our blog with valuable insights, industry trends, and expert tips that help businesses grow and succeed.",
+        "viewCaseStudy": "Read Article",
+        "viewAllProjects": "View All Posts",
+        "backToBlog": "Back to Blog",
+        "categories": {
+            "branding": "Branding",
+            "socialMedia": "Social Media",
+            "webDesign": "Web Design",
+            "advertising": "Paid Advertising",
+            "content": "Content Marketing",
+            "graphics": "Graphic Design",
+            "digitalMarketing": "Digital Marketing"
+        }
+    },
+    "blogPost": {
+        "minRead": "min read",
+        "author": "Aurora Team",
+        "overview": "Overview",
+        "keyInsights": "Key Insights",
+        "whatYouLearn": "What You'll Learn",
+        "learnAbout": "Understanding {tag} and its impact on your business",
+        "gettingStarted": "Getting Started",
+        "gettingStartedText": "Ready to implement these strategies in your business? Our team at Aurora is here to help you navigate the complexities of modern marketing and achieve exceptional results.",
+        "proTip": "💡 Pro Tip",
+        "proTipText": "This approach has proven successful across various industries.",
+        "shareTitle": "Share this article",
+        "shareSubtitle": "Help others discover valuable insights",
+        "shareButton": "Share",
+        "ctaTitle": "Ready to Transform Your Marketing?",
+        "ctaSubtitle": "Let's work together to implement these strategies and take your business to the next level.",
+        "getStarted": "Get Started Today",
+        "readMore": "Read More Articles"
+    },
+    "testimonials": {
+        "badge": "Client Love",
+        "title": "What Our Clients Say",
+        "subtitle": "Don't just take our word for it – hear from the brands we've helped transform.",
+        "testimonial1": {
+            "quote": "Partnering with this agency transformed our online presence. Their targeted strategies boosted our website traffic by over 70% in just three months!",
+            "name": "Fatima Al-Mansouri",
+            "title": "Marketing Director, Al Noor Enterprises"
+        },
+        "testimonial2": {
+            "quote": "Their team delivered exceptional SEO and paid media results. We saw a measurable increase in qualified leads and conversions.",
+            "name": "Khalid Al-Fahad",
+            "title": "CEO, Riyadh Digital Hub"
+        },
+        "testimonial3": {
+            "quote": "From social media to email campaigns, their creative approach helped us connect with our audience like never before. Highly recommended!",
+            "name": "Layla Hassan",
+            "title": "Head of Communications, Zayna Kenz Tech"
+        }
+    },
+    "cta": {
+        "title": "Ready to Grow Your Brand?",
+        "subtitle": "Let's create something amazing together. Get in touch to start your digital transformation journey with expert marketing strategies that work.",
+        "primary": "Start Your Aurora with Us",
+        "secondary": "Explore Our Digital Services"
+    },
+    "footer": {
+        "company": "Aurora",
+        "description": "Dive Into Success - Our mission is to empower businesses by delivering powerful marketing solutions that combine creativity, data, and technology.",
+        "quickLinks": "Quick Links",
+        "contactInfo": "Contact Info",
+        "privacyPolicy": "Privacy Policy",
+        "termsOfService": "Terms of Service",
+        "sections": {
+            "services": "Services",
+            "company": "Company",
+            "legal": "Legal"
+        },
+        "services": {
+            "socialManagement": "Social Media Management",
+            "socialDesigns": "Social Media Designs",
+            "mediaBuying": "Media Buying",
+            "websitesDev": "Websites Development",
+            "mediaProduction": "Media Production",
+            "seo": "SEO",
+            "visualIdentity": "Visual Identity Design"
+        },
+        "copyright": "All rights reserved.",
+        "address": "Naqla Mall, Plot 9, Block 25033, Entertainment District, Obour City, Cairo, Egypt",
+        "email": "Info@Auroraagency.com",
+        "hours": "Sun - Thu: 10AM-6PM"
+    },
+    "about": {
+        "hero": {
+            "title": "We Are Aurora",
+            "subtitle": "At Aurora, we blend strategy, creativity, and data to help ambitious brands grow. From SEO and content to performance marketing and analytics — we craft digital experiences that deliver real results and lasting impact."
+        },
+        "story": {
+            "title": "Our Journey",
+            "description": "Founded in 2025, Aurora was born from a bold vision: to help brands navigate the fast-changing digital landscape with clarity, creativity, and purpose. Our founders saw an opportunity to merge innovative thinking with data-driven strategy, helping businesses grow not just bigger — but smarter. In a short time, we've partnered with forward-thinking clients across industries to deliver impactful campaigns that spark engagement, drive performance, and build lasting brand loyalty. At Aurora, we don't just follow trends — we lead the way with solutions that are built for tomorrow."
+        },
+        "mission": {
+            "title": "Our Mission",
+            "description": "Our mission is to empower businesses by delivering powerful marketing solutions that combine creativity, data, and technology. We partner with our clients to build memorable brands, drive growth, and connect with their audience across every platform."
+        },
+        "vision": {
+            "title": "Our Vision",
+            "description": "To become the most trusted and innovative marketing agency in the region, transforming brands into market leaders through creativity, strategy, and measurable impact."
+        },
+        "values": {
+            "title": "What Drives Us",
+            "subtitle": "Our core values shape everything we do and guide us in creating exceptional work for our clients.",
+            "items": {
+                "strategic": {
+                    "title": "Strategic Thinking",
+                    "description": "Every campaign begins with insight and intention — we build with purpose, backed by data."
+                },
+                "creative": {
+                    "title": "Creative Innovation",
+                    "description": "We challenge conventional marketing with fresh ideas that spark emotion and action."
+                },
+                "collaborative": {
+                    "title": "Client Partnership",
+                    "description": "We grow together. Collaboration and transparency are at the core of every success story we create."
+                },
+                "agility": {
+                    "title": "Agility",
+                    "description": "In a fast-moving digital world, we stay adaptable and ahead of the curve — always learning, testing, and evolving."
+                },
+                "excellence": {
+                    "title": "Excellence",
+                    "description": "From strategy to execution, we hold ourselves to the highest standards to deliver work that makes an impact."
+                }
+            }
+        },
+        "team": {
+            "title": "Meet Our Team",
+            "subtitle": "The creative minds behind every successful campaign. We're passionate professionals who love what we do.",
+            "members": {
+                "magy": {
+                    "name": "Magy Naguib",
+                    "title": "Founder & CEO"
+                },
+                "abubakr": {
+                    "name": "AbuBakr Maher",
+                    "title": "Digital Marketing Manager"
+                },
+                "ammar": {
+                    "name": "Ammar Sayed",
+                    "title": "Graphic Designer"
+                },
+                "jasmine": {
+                    "name": "Jasmine Barka",
+                    "title": "Account Manager"
+                }
+            }
+        }
+    },
+    "servicesPage": {
+        "hero": {
+            "title": "What We Can Do",
+            "titleHighlight": "For You",
+            "subtitle": "From bold strategies to flawless execution, Aurora delivers marketing solutions that drive growth and turn brands into success stories."
+        },
+        "services": {
+            "socialManagement": {
+                "title": "Social Media Management",
+                "description": "We manage your social media platforms with strategic planning, publishing, and engagement to grow your audience and build brand loyalty.",
+                "features": [
+                    "Social Media Strategy",
+                    "Community Management",
+                    "Scheduling",
+                    "Engagement",
+                    "Performance Reporting"
+                ]
+            },
+            "socialDesign": {
+                "title": "Social Media Designs",
+                "description": "Eye-catching, brand-aligned social media creatives designed to capture attention and increase engagement across all platforms.",
+                "features": [
+                    "Custom Visual Posts",
+                    "Motion Graphics",
+                    "Platform-Specific Templates",
+                    "Brand Integration"
+                ]
+            },
+            "mediaBuying": {
+                "title": "Media Buying",
+                "description": "Maximize ROI with data-driven media buying strategies that place your brand in front of the right audience at the right time.",
+                "features": [
+                    "Meta Ads",
+                    "Google Ads",
+                    "TikTok Ads",
+                    "Snapchat Ads",
+                    "LinkedIn Ads",
+                    "E-Commerce Audience Targeting",
+                    "Campaign Optimization"
+                ]
+            },
+            "webDev": {
+                "title": "Websites Development",
+                "description": "Custom, responsive websites that combine sleek design with powerful functionality — built to convert and scale with your business.",
+                "features": [
+                    "UX/UI Design",
+                    "Responsive Development",
+                    "E-commerce",
+                    "CMS Integration",
+                    "Speed Optimization"
+                ]
+            },
+            "mediaProduction": {
+                "title": "Media Production",
+                "description": "Professional video and photography production tailored to tell your brand story and connect with your audience on a deeper level.",
+                "features": [
+                    "Video Shooting",
+                    "Editing",
+                    "Animation",
+                    "Photography",
+                    "Short-Form Content (Reels, TikToks)"
+                ]
+            },
+            "publicRelations": {
+                "title": "Public Relations",
+                "description": "Build a credible, visible brand through strategic PR that amplifies your voice across media outlets, influencers, and online platforms.",
+                "features": [
+                    "Press Releases",
+                    "Influencer Outreach",
+                    "Media Coverage",
+                    "Reputation Management"
+                ]
+            },
+            "contentCreation": {
+                "title": "Content Creation",
+                "description": "We craft impactful content — from copy to visuals — that drives conversations, clicks, and conversions.",
+                "features": [
+                    "Blog Writing",
+                    "Visual Content",
+                    "Scripts",
+                    "Storyboards",
+                    "Branded Content"
+                ]
+            },
+            "seo": {
+                "title": "SEO (Search Engine Optimization)",
+                "description": "Boost your visibility and traffic with powerful SEO strategies built to rank your website on search engines and generate quality leads.",
+                "features": [
+                    "On-Page SEO",
+                    "Technical SEO",
+                    "Keyword Research",
+                    "Link Building",
+                    "Performance Reporting"
+                ]
+            },
+            "accountManagement": {
+                "title": "Account Management",
+                "description": "Dedicated account managers who serve as your strategic partners — ensuring smooth communication, reporting, and execution of all campaigns.",
+                "features": [
+                    "Strategy Alignment",
+                    "Client Communication",
+                    "Performance Tracking",
+                    "Monthly Reporting"
+                ]
+            }
+        },
+        "process": {
+            "title": "Our Process",
+            "subtitle": "How we work with clients to deliver exceptional results through a proven methodology.",
+            "steps": {
+                "discovery": {
+                    "title": "Discovery & Strategy",
+                    "description": "We begin by understanding your brand, goals, audience, and challenges — then develop a tailored strategy to guide all efforts."
+                },
+                "planning": {
+                    "title": "Creative Planning",
+                    "description": "Our team crafts content ideas, design direction, and messaging strategies that align with your vision and market positioning."
+                },
+                "execution": {
+                    "title": "Execution & Production",
+                    "description": "From social media design to website development and media production, we bring the strategy to life with precision and creativity."
+                },
+                "launch": {
+                    "title": "Launch & Optimization",
+                    "description": "Campaigns go live! We monitor performance in real-time, making data-driven adjustments to maximize impact."
+                },
+                "reporting": {
+                    "title": "Reporting & Growth",
+                    "description": "We provide clear, insightful reports — and use those insights to evolve and scale your success over time."
+                }
+            }
+        }
+    },
+    "blogPage": {
+        "hero": {
+            "title": "Our Blog",
+            "highlight": "& Insights",
+            "description": "Explore our blog with valuable insights, industry trends, and expert tips that help businesses grow and succeed."
+        },
+        "filters": {
+            "all": "All",
+            "branding": "Branding",
+            "socialMedia": "Social Media",
+            "webDesign": "Web Design",
+            "advertising": "Paid Advertising",
+            "content": "Content Marketing",
+            "graphics": "Graphic Design"
+        },
+        "grid": {
+            "viewCase": "View Case Study"
+        },
+        "featured": {
+            "title": "Featured Case Studies",
+            "description": "Dive deeper into some of our most successful projects and the strategies that made them work.",
+            "badge": "Featured Case Study",
+            "caseTitle": "Brand Transformation Success",
+            "caseDescription": "When this client approached us, they were struggling with brand recognition in a crowded market. Through comprehensive research and strategic brand development, we created a modern identity that truly represented their innovative spirit.",
+            "metric1": "Brand Recognition Increase",
+            "metric2": "Lead Generation Growth",
+            "readButton": "Read Full Case Study"
+        },
+        "testimonials": {
+            "title": "What Our Clients Say",
+            "testimonial1": {
+                "quote": "Partnering with this agency transformed our online presence. Their targeted strategies boosted our website traffic by over 70% in just three months!",
+                "name": "Fatima Al-Mansouri",
+                "title": "Marketing Director, Al Noor Enterprises"
+            },
+            "testimonial2": {
+                "quote": "Their team delivered exceptional SEO and paid media results. We saw a measurable increase in qualified leads and conversions.",
+                "name": "Khalid Al-Fahad",
+                "title": "CEO, Riyadh Digital Hub"
+            },
+            "testimonial3": {
+                "quote": "From social media to email campaigns, their creative approach helped us connect with our audience like never before. Highly recommended!",
+                "name": "Layla Hassan",
+                "title": "Head of Communications, Zayna Tech"
+            }
+        },
+        "cta": {
+            "title": "Want to Work With Us on Something Amazing?",
+            "description": "Let's create your next success story together. Get in touch to discuss your project.",
+            "button": "Start Your Project"
+        }
+    },
+    "contactPage": {
+        "hero": {
+            "title": "Let's Work",
+            "highlight": "Together",
+            "description": "Ready to transform your brand and drive real results? Get in touch with our team and let's create something amazing together."
+        },
+        "form": {
+            "title": "Send Us a Message",
+            "subtitle": "Fill out the form below and we'll get back to you within 24 hours.",
+            "name": "Name",
+            "namePlaceholder": "Your Full Name",
+            "firstName": "First Name",
+            "firstNamePlaceholder": "John",
+            "lastName": "Last Name",
+            "lastNamePlaceholder": "Doe",
+            "phone": "Phone Number",
+            "phonePlaceholder": "123-456-7890",
+            "email": "Email",
+            "emailPlaceholder": "john@example.com",
+            "company": "Company",
+            "companyPlaceholder": "Your Company",
+            "service": "Service Interest",
+            "servicePlaceholder": "Select a service",
+            "services": {
+                "socialManagement": "Social Media Management",
+                "socialDesign": "Social Media Designs",
+                "mediaBuying": "Media Buying",
+                "webDev": "Websites Development",
+                "mediaProduction": "Media Production",
+                "publicRelations": "Public Relations",
+                "contentCreation": "Content Creation",
+                "seo": "SEO",
+                "visualIdentity": "Visual Identity Design",
+                "other": "Other"
+            },
+            "budget": "Project Budget",
+            "budgetPlaceholder": "Select budget range",
+            "budgetOptions": {
+                "range1": "$5,000 - $10,000",
+                "range2": "$10,000 - $25,000",
+                "range3": "$25,000 - $50,000",
+                "range4": "$50,000+",
+                "discuss": "Let's discuss"
+            },
+            "message": "Message",
+            "messagePlaceholder": "Tell us about your project and goals...",
+            "submit": "Send Message"
+        },
+        "info": {
+            "title": "Get in Touch",
+            "subtitle": "We're here to help bring your vision to life. Reach out through any of the channels below.",
+            "email": {
+                "title": "Email Us",
+                "description": "Send us an email anytime",
+                "value": "Info@Auroraagency.com"
+            },
+            "phone": {
+                "title": "Call Us",
+                "description": "Sun-Thu from 10am to 6pm",
+                "value": "+20 109 111 5510"
+            },
+            "address": {
+                "title": "Visit Us",
+                "description": "Our creative studio",
+                "value": "Naqla Mall, Plot 9, Block 25033, Entertainment District, Obour City, Cairo, Egypt"
+            },
+            "hours": {
+                "title": "Business Hours",
+                "details": "Sun-Thu: 10AM-6PM",
+                "description": "Weekend by appointment"
+            },
+            "map": "Interactive Map"
+        },
+        "faq": {
+            "title": "Frequently Asked Auroraions",
+            "subtitle": "Quick answers to common Auroraions about our services and process.",
+            "Auroraion1": "How long does a typical project take?",
+            "answer1": "Project timelines vary based on scope and deliverables. For example, a social media campaign can launch within 3-5 Days, while website development may take 1 week. We provide a clear timeline upfront for every project, and we stick to it.",
+            "Auroraion2": "What's included in your packages?",
+            "answer2": "Each package is tailored to your brand's needs. Our services typically include strategy development, creative production, platform management, and performance reporting, Media Buying, Branding. Whether you're looking for full-service digital marketing or a single solution, we've got you covered.",
+            "Auroraion3": "Do you work with small businesses or startups?",
+            "answer3": "Absolutely! We're passionate about helping startups and small businesses grow. Our flexible packages and collaborative approach make it easy for any brand to access world-class digital marketing — regardless of size.",
+            "Auroraion4": "What makes your agency different?",
+            "answer4": "At Aurora, we combine creativity, strategy, and data to deliver work that performs — not just looks good. Our team becomes an extension of yours, providing personalized support, full transparency, and results that speak for themselves.",
+            "Auroraion5": "What is your payment structure?",
+            "answer5": "We offer flexible payment options depending on the scope of work — including monthly retainers, milestone-based billing, or project-based fees. You'll always receive a clear proposal and agreement before we begin.",
+            "Auroraion6": "Do you offer ongoing support after launch?",
+            "answer6": "Yes, we do. Whether it's social media management, SEO monitoring, website updates, or content creation, we offer retainer-based support packages to ensure your digital presence stays fresh and effective."
+        },
+        "cta": {
+            "title": "Ready to Start Your Project?",
+            "description": "Don't wait – let's discuss your goals and create a strategy that drives real results.",
+            "primaryButton": "Schedule Free Consultation",
+            "secondaryButton": "View Our Process"
+        }
+    },
+    "privacyPolicy": {
+        "hero": {
+            "title": "Privacy Policy",
+            "subtitle": "We value your privacy and are committed to protecting your personal information. This policy explains how we collect, use, and safeguard your data.",
+            "lastUpdated": "Last updated"
+        },
+        "introduction": {
+            "title": "Introduction",
+            "content": "Aurora Digital Marketing Agency ('we', 'our', or 'us') is committed to protecting and respecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or use our services. Please read this privacy policy carefully. If you do not agree with the terms of this privacy policy, please do not access the site or use our services."
+        },
+        "dataCollection": {
+            "title": "Information We Collect",
+            "intro": "We may collect information about you in a variety of ways. The information we may collect includes:",
+            "personal": {
+                "title": "Personal Information",
+                "items": {
+                    "name": "Name and contact information (email address, phone number)",
+                    "email": "Email address for communication and service delivery",
+                    "phone": "Phone number for direct communication",
+                    "company": "Company information and business details",
+                    "project": "Project requirements and business objectives"
+                }
+            },
+            "technical": {
+                "title": "Technical Information",
+                "items": {
+                    "ip": "IP address and location data",
+                    "browser": "Browser type and version",
+                    "device": "Device information and operating system",
+                    "usage": "Website usage patterns and preferences"
+                }
+            }
+        },
+        "dataUsage": {
+            "title": "How We Use Your Information",
+            "intro": "We use the information we collect for various purposes, including:",
+            "items": {
+                "respond": "To respond to your inquiries and provide customer service",
+                "services": "To deliver and improve our marketing services",
+                "improve": "To analyze and improve our website and services",
+                "communicate": "To communicate with you about our services and updates",
+                "legal": "To comply with legal obligations and protect our rights"
+            }
+        },
+        "dataSharing": {
+            "title": "Information Sharing and Disclosure",
+            "content": "We do not sell, trade, or otherwise transfer your personal information to third parties without your consent, except in the following circumstances:",
+            "items": {
+                "consent": "With your explicit consent or at your direction",
+                "legal": "To comply with legal obligations or respond to legal reAuroras",
+                "business": "In connection with a business transfer or merger"
+            }
+        },
+        "dataSecurity": {
+            "title": "Data Security",
+            "content": "We implement appropriate security measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction. However, no method of transmission over the internet or electronic storage is 100% secure, and we cannot guarantee absolute security."
+        },
+        "userRights": {
+            "title": "Your Rights",
+            "intro": "Depending on your location, you may have certain rights regarding your personal information:",
+            "items": {
+                "access": "The right to access and receive a copy of your personal information",
+                "correct": "The right to correct or update your personal information",
+                "delete": "The right to delete your personal information",
+                "restrict": "The right to restrict the processing of your personal information",
+                "portability": "The right to data portability",
+                "object": "The right to object to the processing of your personal information"
+            }
+        },
+        "cookies": {
+            "title": "Cookies and Tracking Technologies",
+            "content": "We use cookies and similar tracking technologies to enhance your experience on our website. You can control cookie settings through your browser preferences. Some features of our website may not function properly if cookies are disabled."
+        },
+        "changes": {
+            "title": "Changes to This Privacy Policy",
+            "content": "We may update this Privacy Policy from time to time to reflect changes in our practices or legal requirements. We will notify you of any material changes by posting the new Privacy Policy on our website and updating the 'Last Updated' date."
+        },
+        "contact": {
+            "title": "Contact Us",
+            "content": "If you have any Auroraions or concerns about this Privacy Policy or our data practices, please contact us:"
+        }
+    },
+    "termsOfService": {
+        "hero": {
+            "title": "Terms of Service",
+            "subtitle": "These terms and conditions outline the rules and regulations for the use of Aurora Digital Marketing Agency's services and website.",
+            "lastUpdated": "Last updated"
+        },
+        "introduction": {
+            "title": "Introduction",
+            "content": "Welcome to Aurora Digital Marketing Agency. These Terms of Service ('Terms') govern your use of our website and services. By accessing our website or engaging our services, you agree to be bound by these Terms. If you disagree with any part of these terms, then you may not access our services."
+        },
+        "acceptance": {
+            "title": "Acceptance of Terms",
+            "content": "By accessing and using our services, you accept and agree to be bound by the terms and provision of this agreement. If you do not agree to abide by the above, please do not use this service."
+        },
+        "services": {
+            "title": "Services Description",
+            "intro": "Aurora Digital Marketing Agency provides comprehensive digital marketing services including but not limited to:",
+            "items": {
+                "socialMedia": "Social media management and marketing",
+                "webDevelopment": "Website development and design",
+                "mediaBuying": "Media buying and advertising campaigns",
+                "branding": "Brand development and identity design",
+                "contentCreation": "Content creation and marketing",
+                "seo": "Search engine optimization (SEO)",
+                "consultation": "Digital marketing consultation and strategy"
+            }
+        },
+        "userResponsibilities": {
+            "title": "User Responsibilities",
+            "intro": "As a user of our services, you agree to:",
+            "items": {
+                "accurate": "Provide accurate and complete information",
+                "lawful": "Use our services in a lawful manner",
+                "timely": "Provide timely feedback and approvals",
+                "materials": "Ensure you have rights to any materials provided to us",
+                "communication": "Maintain professional communication standards"
+            }
+        },
+        "payment": {
+            "title": "Payment Terms",
+            "content": "Payment terms are specified in individual service agreements. Generally, our payment terms include:",
+            "invoicing": {
+                "title": "Invoicing and Payment",
+                "content": "Invoices are issued according to the agreed schedule. Payment is due within 30 days of invoice date unless otherwise specified."
+            },
+            "late": {
+                "title": "Late Payments",
+                "content": "Late payments may result in service suspension and additional fees. We reserve the right to charge interest on overdue amounts."
+            }
+        },
+        "intellectualProperty": {
+            "title": "Intellectual Property Rights",
+            "ownership": {
+                "title": "Our Intellectual Property",
+                "content": "All content, trademarks, and intellectual property on our website and in our services remain the property of Aurora Digital Marketing Agency unless otherwise specified."
+            },
+            "client": {
+                "title": "Client-Provided Materials",
+                "content": "You retain ownership of materials provided to us, but grant us a license to use them for the agreed services."
+            },
+            "thirdParty": {
+                "title": "Third-Party Resources",
+                "content": "We may use third-party resources in our services. Usage rights and licenses for such resources are governed by their respective terms."
+            }
+        },
+        "confidentiality": {
+            "title": "Confidentiality",
+            "content": "We respect the confidentiality of your business information and will not disclose confidential information to third parties without your consent, except as required by law or as necessary to provide our services."
+        },
+        "liability": {
+            "title": "Limitation of Liability",
+            "content": "Our liability is limited to the amount paid for the specific service in Auroraion. We are not liable for indirect, incidental, or consequential damages. We do not guarantee specific results from our marketing services as results depend on various factors beyond our control."
+        },
+        "termination": {
+            "title": "Termination",
+            "content": "Either party may terminate services with appropriate notice as specified in the service agreement. Upon termination, you remain responsible for payment of services rendered up to the termination date."
+        },
+        "governingLaw": {
+            "title": "Governing Law",
+            "content": "These Terms are governed by and construed in accordance with the laws of Egypt. Any disputes arising from these Terms will be resolved in the courts of Cairo, Egypt."
+        },
+        "changes": {
+            "title": "Changes to Terms",
+            "content": "We reserve the right to modify these Terms at any time. Changes will be effective immediately upon posting on our website. Your continued use of our services after changes constitutes acceptance of the new Terms."
+        },
+        "contact": {
+            "title": "Contact Information",
+            "content": "If you have any Auroraions about these Terms of Service, please contact us:"
+        }
+    },
+    "notFound": {
+        "message": "Oops! Page not found",
+        "returnHome": "Return to Home"
+    },
+    "whatsapp": {
+        "defaultMessage": "Hello! I'm interested in your digital marketing services.",
+        "tooltip": "Chat with us on WhatsApp"
+    },
+    "common": {
+        "loading": "Loading...",
+        "error": "Something went wrong",
+        "success": "Success!",
+        "close": "Close",
+        "open": "Open",
+        "menu": "Menu",
+        "language": "Language",
+        "english": "English",
+        "arabic": "العربية"
+    }
+}
